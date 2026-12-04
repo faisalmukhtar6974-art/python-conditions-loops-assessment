@@ -127,5 +127,5 @@ The following cases describe the expected results from running the programs. Run
 **Test Result:** The program logic has been reviewed against the stated requirements. The expected outcomes are listed above; execute the cases locally to confirm actual results in your Python environment.
 
 ## 7. Author Details
-- GitHub Username: [Enter your GitHub username]
-- Email: [Enter your email address]
+- GitHub Username: faisalmukhtar6974-art
+- Email: faisalmukhtar6974@gmail.com
