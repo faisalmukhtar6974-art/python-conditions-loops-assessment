@@ -127,5 +127,5 @@ The following cases describe the expected results from running the programs. Run
 **Test Result Note:** PASS indicates that the program logic is designed to produce the expected result for the listed test case. Run each case on your computer before final submission to confirm the result in your Python environment.
 
 ## 7. Author Details
-- GitHub Username: [Enter your GitHub username]
-- Email: [Enter your email address]
+- GitHub Username: faisalmukhtar6974-art
+- Email: faisalmukhtar6974@gmail.com
